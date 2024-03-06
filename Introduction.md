@@ -7,6 +7,7 @@ https://www.linkedin.com/in/ashish-jha-73b459134/
 ● Specializing in microservices application architecture.
 
 # Skills and Technologies:
+
 ● Proficient in various technologies and tools including:
 ● Containerization: Podman, Docker
 ● Orchestration: OpenShift
@@ -22,9 +23,9 @@ https://www.linkedin.com/in/ashish-jha-73b459134/
 ● Data Grid
 ● Linux with multiple distribution
 
-Key Skills:
+# Key Skills:
 
-Automation Tools:
+**_Automation Tools:_**
 ● Ansible
 ● Jenkins
 ● Git
@@ -33,35 +34,41 @@ Automation Tools:
 ● GitOps
 ● Helm
 
-Containers and Orchestration:
+**_Containers and Orchestration:_**
 ● Kubernetes (K8s)
 ● Docker
 ● Podman
 ● Red Hat OpenShift Container Platform (RHOCP)
-Messaging:
+
+_**Messaging**_:
 ● ActiveMQ
 ● Kafka
-Integration Patterns & Microservices:
+
+_**Integration Patterns & Microservices:**_
 ● Camel
 ● Spring Boot
 ● Quarkus
-Middleware:
+
+_**Middleware:**_
 ● JBoss Fuse
-Cache:
+
+_**Cache:**_
 ● Data Grid
 ● Infinispan
-Scripting:
+
+_**Scripting:**_
 ● Python Scripting
 ● Shell Scripting
 
-Operating Systems:
+_**Operating Systems:**_
 ● Red Hat
 ● Ubuntu
 ● Mint
 ● Fedora
 ● CentOS
 ● Debian
-Server Management:
+
+_**Server Management:**_
 ● FTP
 ● Apache
 ● NFS
@@ -77,58 +84,74 @@ Server Management:
 ● Web server
 ● Nagios
 ● Zimbra
-Networking in Linux:
+
+_**Networking in Linux:**_
 ● Bonding
 ● Tcpdump
-Red Hat Cluster:
+
+_Red Hat Cluster:_
 ● Ricci Luci Cluster
-IP Addressing:
+
+_**IP Addressing:**_
 ● IPv4
 ● Subnetting of IPv4
-Firewall:
 
+_**Firewall:**_
 ● Pfsense
-Web Applications:
+
+_**Web Applications:**_
 ● Apache
 ● HAProxy
 ● Nginx
-Proxy Server:
+
+**_Proxy Server:_**
 ● Squid Proxy
 ● Nginx
-Cloud Storage:
+
+**_Cloud Storage:_**
 ● OwnCloud
-Object Storage:
+
+_**Object Storage:**_
 ● Minio
-Databases:
+
+**_Databases_**:
 ● MySQL
 ● PostgreSQL
-Virtualization:
+
+**_Virtualization:_**
 ● KVM
 ● Oracle Virtualization
-High Availability:
+
+_**High Availability:**_
 ● Red Hat Cluster Suite
 ● Corosync Pacemaker Cluster
-Storage Protocols:
-● iSCSI
-Logs Management:
-● Rsyslog configuration
 
+_**Storage Protocols:**_
+● iSCSI
+
+_**Logs Management:**_
+● Rsyslog configuration
 ● Log-rotation configuration
-Monitoring Tools:
+
+_**Monitoring Tools:**_
 ● Nagios administration
 ● Nagios graph
 ● Prometheus
 ● Grafana
 ● Prometheus Client Library
-Authentication Tools:
+
+_Authentication Tools:_
 ● OPENLDAP SERVER
 ● IPA SERVER
 ● 389-Server
 ● Keycloak
 ● SSO
-Security:
+
+_**Security:**_
 ● PKI (SSL/TLS)
-Storage Management:
+
+_**Storage Management:**_
 ● LVM (Logical Volume Management)
-API Management:
+
+_**API Management:**_
 ● 3scale
